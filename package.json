@@ -4,6 +4,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "format": "prettier --write \"**/*.{js,ts,tsx,md}\""
   },
@@ -14,30 +15,31 @@
     "singleQuote": false
   },
   "dependencies": {
-    "@radix-ui/react-tooltip": "1.4.1",
+    "@radix-ui/react-tooltip": "1.5.1",
     "@vercel/analytics": "2.0.1",
     "class-variance-authority": "0.7.1",
     "clsx": "2.1.1",
-    "next": "16.4.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-icons": "5.7.0",
-    "sharp": "0.35.5",
-    "tailwind-merge": "3.7.0",
+    "sharp": "0.35.6",
+    "tailwind-merge": "3.7.3",
     "use-count-up": "3.0.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "4.3.3",
+    "@tailwindcss/postcss": "4.3.5",
     "@types/node": "24.19.2",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "eslint": "10.12.0",
-    "eslint-config-next": "16.4.1",
-    "postcss": "^8.4.14",
-    "prettier": "3.9.10",
+    "@typescript/native": "npm:typescript@7.1.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "postcss": "8.5.35",
+    "prettier": "3.10.3",
     "prettier-plugin-tailwindcss": "0.8.1",
-    "tailwindcss": "4.3.3",
+    "tailwindcss": "4.3.5",
     "tailwindcss-animate": "1.0.7",
-    "typescript": "6.0.3"
+    "typescript": "npm:@typescript/typescript6@6.0.3"
   }
 }

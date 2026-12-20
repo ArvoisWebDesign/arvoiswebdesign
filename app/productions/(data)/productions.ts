@@ -48,6 +48,18 @@ const tags = {
         key: "aspnetcore7mvc",
         name: "ASP.NET Core 7 MVC"
     },
+    dotnet11: {
+        key: "dotnet11",
+        name: ".NET 11"
+    },
+    blazorwebapp: {
+        key: "blazorwebapp",
+        name: "Blazor Web App"
+    },
+    fluentuiblazor: {
+        key: "fluentuiblazor",
+        name: "FluentUI Blazor"
+    },
     bootstrap: {
         key: "bootstrap",
         name: "Bootstrap"
@@ -67,6 +79,28 @@ const tags = {
 }
 
 export const productions:Production[] = [
+    {
+        key: "fluentspool",
+        name: "FluentSpool",
+        href: "",
+        github: "https://github.com/ArvoisWebDesign/FluentSpool",
+        description: "Gestion de tourets et simulation d'enroulement de câbles",
+        previewImg: {
+            src: "/productions/screenshot-fluentspool-1-home.png",
+            alt: "FluentSpool preview (home page)"
+        },
+        mobileImg: {
+            src: "",
+            alt: ""
+        },
+        tags: [
+            tags.dotnet11,
+            tags.blazorwebapp,
+            tags.fluentuiblazor,
+            tags.sqlserver,
+            tags.github
+        ]
+    },
     {
         key: "slvv",
         name: "SLVV",

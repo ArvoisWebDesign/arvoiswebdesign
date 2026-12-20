@@ -17,8 +17,8 @@ export default function Footer() {
             <div>
                 <ul>
                     <li className="font-bold">Tech stack du site</li>
-                    <li>NextJS 16.4.1</li>
-                    <li>TailwindCSS 4.3.3</li>
+                    <li>NextJS 16.5.3</li>
+                    <li>TailwindCSS 4.3.5</li>
                     <li>Typescript</li>
                     <li>
                         <Link 
