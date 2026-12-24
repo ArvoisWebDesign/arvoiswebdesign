@@ -1,19 +1,15 @@
-import Link from "next/link"
 import { FaLinkedin } from "react-icons/fa"
+
+import { buttonVariants } from "@/components/ui/button"
 
 export default function BtnLinkedin() {
     return (
-        <Link href="https://www.linkedin.com/in/lucas-arvois/"
+        <a href="https://www.linkedin.com/in/lucas-arvois/"
             target="_blank"
-            className="font-bold flex flex-row 
-                w-fit px-2 py-1 items-center align-middle
-                rounded-lg border-2 border-aw-greyblue drop-shadow-aw-dark-4
-                bg-aw-greyblue/25 hover:bg-aw-greyblue/50"
-            title="Linkedin">
+            title="Linkedin"
+            className={buttonVariants({ variant: "default", })}>
             <FaLinkedin />
-            <span className="pl-2">
-                Linkedin
-            </span>
-        </Link>
+            Linkedin
+        </a>
     )
 }

@@ -5,9 +5,15 @@ import "./globals.css"
 import React from "react"
 
 import type { Metadata, Viewport } from "next"
-import { Montserrat } from "next/font/google"
+import { Montserrat, Inter } from "next/font/google"
+
+import BackgroundMeshGradient from "./(components)/BackgroundMeshGradient"
 import Header from "./(components)/header"
 import Footer from "./(components)/footer"
+
+import { cn } from "@/lib/utils";
+
+const inter = Inter({subsets:['latin'],variable:'--font-sans'});
 
 const importedFont = Montserrat({
     subsets: ["latin"],
@@ -68,16 +74,20 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children } : { children: React.ReactNode }) {
     return (
-        <html lang="fr" className={importedFont.className}>
-            <body className="bg-aw-background bg-cover bg-fixed bg-center text-aw-white text-lg
-                grid grid-rows-[auto_min-content_repeat(999,0px)] min-h-screen">
+        <html lang="fr" className={cn(importedFont.className, "dark", "font-sans", inter.variable)}>
+            
+            <body>
                 <Header />
                 
-                <main className="p-8 mt-24">
-                    {children}
+                <main className="absolute z-40 w-full h-full pt-24 flex flex-col">
+                    <div className="p-8 grow">
+                        {children}
+                    </div>
+
+                    <Footer />
                 </main>
                 
-                <Footer />
+                <BackgroundMeshGradient />
 
                 <Analytics />
             </body>

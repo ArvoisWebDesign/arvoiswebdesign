@@ -16,7 +16,7 @@ export default function Cv() {
     return (
         <>
             <div className="flex flex-row flex-wrap mb-8 gap-8">
-                <h1 className="font-black text-3xl">Curriculum Vitae</h1>
+                <h1 className="font-black italic text-3xl">Curriculum Vitae</h1>
 
                 <div className="w-fit flex flex-row flex-wrap gap-4 ml-auto">
                     <BtnDownloadCv />
@@ -28,7 +28,8 @@ export default function Cv() {
             <div className="grid grid-flow-row lg:grid-flow-col grid-cols-auto gap-8">
                 <div className="flex flex-col gap-8">
                     <div className="p-4 rounded-2xl flex flex-col gap-4
-                        bg-aw-dark/50 shadow-aw-dark-8">
+                        bg-aw-dark/50
+                        shadow-aw-dark-8">
                         <h2 className="font-bold text-2xl">
                             Experiences professionnelles
                         </h2>

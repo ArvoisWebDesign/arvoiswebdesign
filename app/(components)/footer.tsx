@@ -1,11 +1,14 @@
-import Link from "next/link"
 import BtnLinkedin from "./btnLinkedin"
 import BtnGithub from "./btnGithub"
 
+import { buttonVariants } from "@/components/ui/button"
+
 export default function Footer() {
     return (
-        <footer className="text-sm text-center p-4
-            bg-aw-dark/50 shadow-aw-dark-8
+        <footer className="
+            text-sm text-center p-4
+            bg-aw-dark/50
+            shadow-aw-dark-8
             grid grid-cols-2 animate-opacity">
             <div>
                 <p className="font-bold">Liens</p>
@@ -21,14 +24,12 @@ export default function Footer() {
                     <li>TailwindCSS 4.3.5</li>
                     <li>Typescript</li>
                     <li>
-                        <Link 
-                            href={"https://github.com/ArvoisWebDesign/arvoiswebdesign"}
+                        <a href="https://github.com/ArvoisWebDesign/arvoiswebdesign"
                             target="_blank"
-                            className="inline-block font-bold px-2 py-1 rounded-lg
-                                border-2 border-aw-greyblue bg-aw-greyblue/25
-                                hover:bg-aw-greyblue/50 drop-shadow-aw-dark-4">
+                            title="GitHub repo"
+                            className={buttonVariants({ variant: "default", })}>
                             Code open source 💗
-                        </Link>
+                        </a>
                     </li>
                 </ul>
             </div>

@@ -1,5 +1,7 @@
 "use client"
 
+import { Button } from "@/components/ui/button"
+
 const mail : string = "arvoiswebdesign@gmail.com"
 
 function handleShowMail() {
@@ -14,12 +16,9 @@ function handleShowMail() {
 export default function Mail() {
     return (
         <>
-            <button onClick={handleShowMail} id="btnMail"
-                className="font-bold px-2 py-1
-                    rounded-lg border-2 border-aw-greyblue drop-shadow-aw-dark-4
-                    bg-aw-greyblue/25 hover:bg-aw-greyblue/50">
+            <Button onClick={handleShowMail} id="btnMail">
                 Afficher adresse mail
-            </button>
+            </Button>
             <p id="mail"></p>
         </>
     )

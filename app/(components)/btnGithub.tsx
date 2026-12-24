@@ -1,19 +1,15 @@
-import Link from "next/link"
 import { FaGithub } from "react-icons/fa"
+
+import { buttonVariants } from "@/components/ui/button"
 
 export default function BtnGithub() {
     return (
-        <Link href="https://github.com/ArvoisWebDesign" 
+        <a href="https://github.com/ArvoisWebDesign"
             target="_blank"
-            className="font-bold flex flex-row 
-                w-fit px-2 py-1 items-center align-middle
-                rounded-lg border-2 border-aw-greyblue shadow-aw-dark-8
-                bg-aw-greyblue/10 hover:bg-aw-greyblue/50"
-            title="GitHub">
+            title="GitHub"
+            className={buttonVariants({ variant: "default", })}>
             <FaGithub />
-            <span className="pl-2">
-                GitHub
-            </span>
-        </Link>
+            GitHub
+        </a>
     )
 }
