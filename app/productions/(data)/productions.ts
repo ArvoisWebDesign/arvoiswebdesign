@@ -68,6 +68,10 @@ const tags = {
         key: "sqlserver",
         name: "SQL Server"
     },
+    supabase: {
+        key: "supabase",
+        name: "Supabase"
+    },
     azuredeploy: {
         key: "azuredeploy",
         name: "Déploiement Azure"
@@ -84,7 +88,7 @@ export const productions:Production[] = [
         name: "FluentSpool",
         href: "",
         github: "https://github.com/ArvoisWebDesign/FluentSpool",
-        description: "Gestion de tourets et simulation d'enroulement de câbles",
+        description: "Application web de gestion de tourets et simulation d'enroulement de câbles. Stack .NET 11 / Blazor web app, développé à la main + github copilot.",
         previewImg: {
             src: "/productions/screenshot-fluentspool-1-home.png",
             alt: "FluentSpool preview (home page)"
@@ -98,6 +102,29 @@ export const productions:Production[] = [
             tags.blazorwebapp,
             tags.fluentuiblazor,
             tags.sqlserver,
+            tags.github
+        ]
+    },
+    {
+        key: "agenticspool",
+        name: "AgenticSpool",
+        href: "https://agenticspool.vercel.app/",
+        github: "https://github.com/ArvoisWebDesign/agenticspool",
+        description: "Application web de gestion de tourets et simulation d'enroulement de câbles. Stack Nextjs / Supabase (SSR Auth), initialisé à la main + workflow IA avancé.",
+        previewImg: {
+            src: "/productions/screenshot-fluentspool-1-home.png",
+            alt: "AgenticSpool preview (home page)"
+        },
+        mobileImg: {
+            src: "",
+            alt: ""
+        },
+        tags: [
+            tags.nextjs16app,
+            tags.typescript,
+            tags.tailwindcss,
+            tags.supabase,
+            tags.verceldeploy,
             tags.github
         ]
     },
@@ -140,33 +167,33 @@ export const productions:Production[] = [
         },
         tags: [
             tags.nextjs16app,
-            tags.tailwindcss,
             tags.typescript,
+            tags.tailwindcss,
             tags.turbopack,
             tags.verceldeploy,
             tags.github
         ]
     },
-    {
-        key: "awmm",
-        name: "AW Mouse Management",
-        href: "",
-        github: "https://github.com/ArvoisWebDesign/aw-mouse-management",
-        description: "Site test fullstack ASP.NET Core 7 (MVC) avec base de donnée SQL Server",
-        previewImg: {
-            src: "/productions/aw-mouse-management-home.JPG",
-            alt: "AW mouse management preview"
-        },
-        mobileImg: {
-            src: "/productions/aw-mouse-management-home-mobile.JPG",
-            alt: "AW mouse management responsive preview"
-        },
-        tags: [
-            tags.aspnetcore7mvc,
-            tags.bootstrap,
-            tags.sqlserver,
-            tags.azuredeploy,
-            tags.github
-        ]
-    }
+    // {
+    //     key: "awmm",
+    //     name: "AW Mouse Management",
+    //     href: "",
+    //     github: "https://github.com/ArvoisWebDesign/aw-mouse-management",
+    //     description: "Site test fullstack ASP.NET Core 7 (MVC) avec base de donnée SQL Server",
+    //     previewImg: {
+    //         src: "/productions/aw-mouse-management-home.JPG",
+    //         alt: "AW mouse management preview"
+    //     },
+    //     mobileImg: {
+    //         src: "/productions/aw-mouse-management-home-mobile.JPG",
+    //         alt: "AW mouse management responsive preview"
+    //     },
+    //     tags: [
+    //         tags.aspnetcore7mvc,
+    //         tags.bootstrap,
+    //         tags.sqlserver,
+    //         tags.azuredeploy,
+    //         tags.github
+    //     ]
+    // }
 ]

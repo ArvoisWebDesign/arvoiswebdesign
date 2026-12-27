@@ -25,12 +25,12 @@ export default function Productions() {
             </div>
             
             {/*cards container*/}
-            <div className="flex flex-row flex-wrap gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
                 {productions.map((production) => {
                     {/*card*/}
                     return (
-                        <div key={production.key}>
-                            <Card className="w-100 bg-aw-dark/50 shadow-aw-dark-8">
+                        <div key={production.key} className="">
+                            <Card className="bg-aw-dark/50 shadow-aw-dark-8">
                                 <Image 
                                     src={production.previewImg.src} 
                                     alt={production.previewImg.alt}

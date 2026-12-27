@@ -44,6 +44,11 @@ export const languages:Skill[] = [
         key: "typescript",
         name: "Typescript",
         cssClass: "rare"
+    },
+    {
+        key: "cobol",
+        name: "COBOL",
+        cssClass: "common"
     }
 ]
 
@@ -59,6 +64,16 @@ export const frameworks:Skill[] = [
         cssClass: "legendary"
     },
     {
+        key: "nextjs",
+        name: "NextJS",
+        cssClass: "epic"
+    },
+    {
+        key: "react",
+        name: "ReactJS",
+        cssClass: "epic"
+    },
+    {
         key: "tailwindcss",
         name: "TailwindCSS",
         cssClass: "epic"
@@ -71,16 +86,6 @@ export const frameworks:Skill[] = [
     {
         key: "quasar",
         name: "Quasar",
-        cssClass: "rare"
-    },
-    {
-        key: "nextjs",
-        name: "NextJS",
-        cssClass: "rare"
-    },
-    {
-        key: "react",
-        name: "ReactJS",
         cssClass: "rare"
     },
     {
@@ -105,6 +110,11 @@ export const sgbd_orm:Skill[] = [
         key: "entityframework",
         name: "Entity Framework",
         cssClass: "epic"
+    },
+    {
+        key: "postgresql",
+        name: "PostgreSQL",
+        cssClass: "common"
     }
 ]
 
@@ -115,8 +125,18 @@ export const devops:Skill[] = [
         cssClass: "epic"
     },
     {
+        key: "vercel",
+        name: "Vercel",
+        cssClass: "rare"
+    },
+    {
+        key: "supabase",
+        name: "Supabase",
+        cssClass: "rare"
+    },
+    {
         key: "github",
         name: "GitHub",
-        cssClass: "common"
+        cssClass: "rare"
     }
 ]

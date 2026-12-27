@@ -27,7 +27,7 @@ export default function Home() {
                         alt="Photo de Lucas ARVOIS, développeur fullstack"
                         width={240}
                         height={360}
-                        className="rounded-lg" priority />
+                        className="rounded-lg" preload />
                 </div>
 
                 <div className="flex flex-col gap-4 p-4 w-fit
@@ -35,11 +35,12 @@ export default function Home() {
                     <div>
                         <h3 className="font-bold">Développeur fullstack</h3>
                         <ul className="text-muted-foreground">
-                            <li>+4 ans d&apos;expérience</li>
-                            <li>Maîtrise du .NET (ASP / jQuery / C#) et SQL Server</li>
-                            <li>Grande capacité d&apos;adaptation, habitué aux codebases legacy</li>
-                            <li>Code avec/sans IA, en équipe ou en solo</li>
-                            <li>Disponible ASAP sur Strasbourg et proximité</li>
+                            <li>+4 ans d&apos;expérience / Bac +2.</li>
+                            <li>Maîtrise du .NET (C# / ASP / Blazor / jQuery) et SQL Server.</li>
+                            <li>Connaissance de la stack Vercel (NextJS / ReactJS / Shadcn / TailwindCSS) et Supabase.</li>
+                            <li>Grande capacité d&apos;adaptation, habitué aux codebases legacy.</li>
+                            <li>Code avec/sans IA, en équipe ou en solo.</li>
+                            <li>Disponible ASAP sur Strasbourg et proximité.</li>
                         </ul>
                     </div>
                     
