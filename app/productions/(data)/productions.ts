@@ -112,7 +112,7 @@ export const productions:Production[] = [
         github: "https://github.com/ArvoisWebDesign/agenticspool",
         description: "Application web de gestion de tourets et simulation d'enroulement de câbles. Stack Nextjs / Supabase (SSR Auth), initialisé à la main + workflow IA avancé.",
         previewImg: {
-            src: "/productions/screenshot-fluentspool-1-home.png",
+            src: "/productions/screenshot-agenticspool-1-home.png",
             alt: "AgenticSpool preview (home page)"
         },
         mobileImg: {
